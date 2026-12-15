@@ -2,5 +2,5 @@
 **This reposetor is a plase to share my skool projekts with my teatcher.**
 
 ## Navigation
-Reguler exercises are found under `/lern`, where the subfolders are named appropriately based on with code language used within.
-The numbers in the begining of file names refere to the numbers on the exercises on clasroom, and the -x referes to different tasks within a exercise.
+Regular exercises are found under `/learn`, where the subfolders are named appropriately based on the programming language used inside.
+The numbers at the beginning of file names refer to the exercise numbers in Google Classroom. The `-x` refers to different tasks within an exercise, except for Python files, which use `_x`.
